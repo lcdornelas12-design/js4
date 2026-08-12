@@ -1,0 +1,9 @@
+ex4
+
+let saldo = 100;
+ let valorProduto = 80;
+ if (saldo >= valorProduto) 
+{ console.log("Compra aprovada"); 
+} else 
+{ console.log("Saldo insuficiente"); }
+
